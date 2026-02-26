@@ -1,0 +1,11 @@
+import Verbose.Tactics.Notations
+import Verbose.Ukrainian.Assume
+import Verbose.Ukrainian.By
+import Verbose.Ukrainian.Calc
+import Verbose.Ukrainian.Claim
+import Verbose.Ukrainian.Fix
+import Verbose.Ukrainian.Lets
+import Verbose.Ukrainian.Since
+import Verbose.Ukrainian.We
+import Verbose.Ukrainian.Widget
+import Verbose.Ukrainian.Statements
